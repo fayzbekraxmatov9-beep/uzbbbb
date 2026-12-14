@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DLS 27 — Squad Builder & Stats</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-badge">DLS 27</span>
+      <h1>Squad Builder &amp; Stats</h1>
+    </div>
+    <div class="controls">
+      <label for="formation-select">Sxema:</label>
+      <select id="formation-select">
+        <option value="4-3-3">4-3-3</option>
+        <option value="4-4-2">4-4-2</option>
+        <option value="3-5-2">3-5-2</option>
+        <option value="4-2-3-1">4-2-3-1</option>
+      </select>
+      <button id="auto-fill-btn" class="btn btn-primary">Avto-tarkib</button>
+      <button id="clear-btn" class="btn btn-secondary">Tozalash</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left: Pitch & Team Stats -->
+    <section class="pitch-section">
+      <div class="stats-bar">
+        <div class="stat-box">
+          <span class="stat-label">Umumiy (OVR)</span>
+          <span class="stat-value" id="team-ovr">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Hujum (ATK)</span>
+          <span class="stat-value" id="team-atk">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Yarim himoya (MID)</span>
+          <span class="stat-value" id="team-mid">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Himoya (DEF)</span>
+          <span class="stat-value" id="team-def">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">O'yinchilar</span>
+          <span class="stat-value" id="team-count">0/11</span>
+        </div>
+      </div>
+
+      <div class="pitch" id="pitch">
+        <div class="pitch-line center-line"></div>
+        <div class="pitch-circle"></div>
+        <div class="penalty-box top"></div>
+        <div class="penalty-box bottom"></div>
+        <!-- Player slots rendered by JS -->
+      </div>
+      <p class="hint">Maydondagi bo'sh joyni bosing, so'ngra o'ng tomondan o'yinchi tanlang.</p>
+    </section>
+
+    <!-- Right: Player Market -->
+    <aside class="market-section">
+      <div class="market-header">
+        <h2>O'yinchilar bazasi</h2>
+        <div class="filters">
+          <input type="text" id="search-input" placeholder="Ism bo'yicha qidirish..." />
+          <select id="pos-filter">
+            <option value="ALL">Barcha pozitsiyalar</option>
+            <option value="GK">GK (Darvozabon)</option>
+            <option value="DEF">DEF (Himoyachi)</option>
+            <option value="MID">MID (Yarim himoya)</option>
+            <option value="FWD">FWD (Hujumchi)</option>
+          </select>
+        </div>
+      </div>
+      <div class="player-list" id="player-list">
+        <!-- Players rendered by JS -->
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
