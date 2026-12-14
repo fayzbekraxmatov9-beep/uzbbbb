@@ -22,6 +22,112 @@ body {
   min-height: 100vh;
 }
 
+.play-store-hero {
+  background: linear-gradient(180deg, #162038 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--panel-border);
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.play-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.app-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--accent), #0077ff);
+  color: #061018;
+  font-weight: 900;
+  font-size: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  box-shadow: 0 8px 20px rgba(0, 229, 163, 0.25);
+}
+
+.app-icon span {
+  font-size: 1.6rem;
+}
+
+.app-meta h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.dev-name {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.play-badges {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.play-badges small {
+  display: block;
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.play-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.btn-install {
+  background: #01875f;
+  color: #fff;
+  text-decoration: none;
+  padding: 11px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.btn-install:hover {
+  background: #01a373;
+}
+
+.play-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.play-tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.play-tags span {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
 .topbar {
   display: flex;
   flex-wrap: wrap;
